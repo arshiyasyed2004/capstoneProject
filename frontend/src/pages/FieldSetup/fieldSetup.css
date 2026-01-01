@@ -1,0 +1,96 @@
+/* HEALTH SUMMARY */
+.health-summary {
+  margin-top: 20px;
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.summary-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+/* COLOR DOTS */
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dot.healthy {
+  background: #4caf50;
+}
+
+.dot.stressed {
+  background: #ffeb3b;
+}
+
+.dot.diseased {
+  background: #f44336;
+}
+.grid-container {
+  border: 2px dashed red;
+}
+
+/* IMAGE THUMBNAILS */
+.image-list {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.thumb {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.thumb.active {
+  border-color: #4caf50;
+}
+
+.thumb:hover {
+  transform: scale(1.05);
+}
+
+.field-preview {
+  min-height: 250px;
+}
+
+/* GRID ROW */
+.grid-row {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+/* GRID CELL */
+.grid-cell {
+  width: 24px;
+  height: 24px;
+  background: #e6f4ea;
+  border: 1px solid #cfe8d9;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* HEALTH COLORS */
+.grid-cell.healthy {
+  background: #4caf50;
+}
+
+.grid-cell.stressed {
+  background: #ffeb3b;
+}
+
+.grid-cell.diseased {
+  background: #f44336;
+}

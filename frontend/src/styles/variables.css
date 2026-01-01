@@ -1,0 +1,27 @@
+:root {
+  /* COLORS */
+  --color-bg: #f5f5f5;
+  --color-card: #ffffff;
+  --color-text-primary: #222222;
+  --color-text-secondary: #666666;
+
+  --color-green: #1e7f43;
+  --color-green-light: #e7f6ec;
+
+  /* SHADOWS */
+  --shadow-soft: 0 4px 10px rgba(0, 0, 0, 0.06);
+  --shadow-medium: 0 6px 16px rgba(0, 0, 0, 0.08);
+
+  /* RADIUS */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+
+  /* SPACING */
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+
+  /* TRANSITIONS */
+  --transition-fast: 0.25s ease;
+}

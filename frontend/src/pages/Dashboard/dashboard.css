@@ -1,0 +1,85 @@
+/* =========================
+   DESKTOP & LARGE SCREENS
+   ========================= */
+.page {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--color-bg);
+  display: flex;
+  justify-content: center;
+}
+
+.dashboard {
+  width: 100%;
+  max-width: 1200px;
+  padding: 24px;
+}
+
+@media (min-width: 1024px) {
+  .dashboard {
+    max-width: 1200px;
+    padding: var(--space-lg);
+  }
+
+  /* Header spacing */
+  .header {
+    margin-bottom: var(--space-lg);
+  }
+
+  /* Weather card gets more breathing room */
+  .weather-card {
+    background: var(--color-card);
+    border-radius: var(--radius-md);
+    padding: 24px;
+    box-shadow: var(--shadow-medium);
+    max-width: 420px;
+  }
+
+  /* Crop selector larger */
+  .crop-selector {
+    padding: 18px 24px;
+    font-size: 16px;
+  }
+
+  /* Metrics grid becomes wider */
+  .metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 16px;
+  }
+
+  /* Cards feel more premium on desktop */
+  .metric-card {
+    background: var(--color-card);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .metric-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-medium);
+  }
+}
+
+@media (min-width: 1024px) {
+  .dashboard {
+    max-width: 1200px;
+    padding: var(--space-lg);
+  }
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+@media (min-width: 1024px) {
+  .metrics-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
